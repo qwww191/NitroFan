@@ -1,6 +1,6 @@
-# Nitro Fan
+# Father of All Institutions Fan Control
 
-โปรแกรมดูอุณหภูมิและปรับพัดลมสำหรับ Windows 10/11 ปรับแยกแต่ละตัวได้ และแสดงข้อมูลเครื่อง
+โปรแกรมดูอุณหภูมิและปรับพัดลมสำหรับ Windows 10/11 ปรับแยกแต่ละตัวได้ จำโหมดล่าสุด และแสดงข้อมูลเครื่อง
 
 **ดาวน์โหลด:** [NitroFan.exe รุ่นล่าสุด](https://github.com/qwww191/NitroFan/releases/latest) เปิดแล้วกด "ใช่" เมื่อ Windows ขอสิทธิ์
 
